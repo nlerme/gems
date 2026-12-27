@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="302" viewBox="0 0 800 302" role="img" aria-labelledby="title desc">
+<title id="title">One masked expansion</title><desc id="desc">The two outer sites are fixed. Sites 2, 3 and 4 can choose to keep 1 or take 2. Selecting 2 for all three reduces the energy from 6 to 3.</desc>
+<rect width="800" height="302" rx="16" fill="#f6f9fc"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="28" y="48" text-anchor="start" font-size="16" font-weight="600" fill="#16324b">Site</text>
+<text x="28" y="116" text-anchor="start" font-size="16" font-weight="600" fill="#16324b">Current label</text>
+<text x="28" y="181" text-anchor="start" font-size="16" font-weight="600" fill="#16324b">Allowed labels</text>
+<text x="28" y="249" text-anchor="start" font-size="16" font-weight="600" fill="#16324b">Accepted label</text>
+<path d="M22 76 L778 76" stroke="#d4e0ea" stroke-width="1.4" fill="none"/>
+<path d="M22 210 L778 210" stroke="#d4e0ea" stroke-width="1.4" fill="none"/>
+<path d="M244 43 L732 43" stroke="#526e87" stroke-width="2.5" fill="none"/>
+<circle cx="244" cy="43" r="21" fill="white" stroke="#16324b" stroke-width="2.5"/>
+<text x="244" y="48" text-anchor="middle" font-size="20" font-weight="400" fill="#16324b"><tspan font-style="italic">u</tspan><tspan dy="5" font-size="13">1</tspan></text>
+<text x="244" y="116" text-anchor="middle" font-size="18" font-weight="400" fill="#16324b">1</text>
+<rect x="205" y="152" width="78" height="40" rx="10" fill="#e2eaf1"/>
+<text x="244" y="179" text-anchor="middle" font-size="18" font-weight="400" fill="#16324b">{1}</text>
+<text x="244" y="249" text-anchor="middle" font-size="19" font-weight="600" fill="#16324b">1</text>
+<text x="244" y="279" text-anchor="middle" font-size="13" font-weight="400" fill="#526e87">Fixed</text>
+<circle cx="366" cy="43" r="21" fill="white" stroke="#16324b" stroke-width="2.5"/>
+<text x="366" y="48" text-anchor="middle" font-size="20" font-weight="400" fill="#16324b"><tspan font-style="italic">u</tspan><tspan dy="5" font-size="13">2</tspan></text>
+<text x="366" y="116" text-anchor="middle" font-size="18" font-weight="400" fill="#16324b">1</text>
+<rect x="327" y="152" width="78" height="40" rx="10" fill="#d7f5eb"/>
+<text x="366" y="179" text-anchor="middle" font-size="18" font-weight="400" fill="#08776e">{1, 2}</text>
+<text x="366" y="249" text-anchor="middle" font-size="19" font-weight="600" fill="#08776e">2</text>
+<text x="366" y="279" text-anchor="middle" font-size="13" font-weight="400" fill="#08776e">Changed</text>
+<circle cx="488" cy="43" r="21" fill="white" stroke="#16324b" stroke-width="2.5"/>
+<text x="488" y="48" text-anchor="middle" font-size="20" font-weight="400" fill="#16324b"><tspan font-style="italic">u</tspan><tspan dy="5" font-size="13">3</tspan></text>
+<text x="488" y="116" text-anchor="middle" font-size="18" font-weight="400" fill="#16324b">1</text>
+<rect x="449" y="152" width="78" height="40" rx="10" fill="#d7f5eb"/>
+<text x="488" y="179" text-anchor="middle" font-size="18" font-weight="400" fill="#08776e">{1, 2}</text>
+<text x="488" y="249" text-anchor="middle" font-size="19" font-weight="600" fill="#08776e">2</text>
+<text x="488" y="279" text-anchor="middle" font-size="13" font-weight="400" fill="#08776e">Changed</text>
+<circle cx="610" cy="43" r="21" fill="white" stroke="#16324b" stroke-width="2.5"/>
+<text x="610" y="48" text-anchor="middle" font-size="20" font-weight="400" fill="#16324b"><tspan font-style="italic">u</tspan><tspan dy="5" font-size="13">4</tspan></text>
+<text x="610" y="116" text-anchor="middle" font-size="18" font-weight="400" fill="#16324b">1</text>
+<rect x="571" y="152" width="78" height="40" rx="10" fill="#d7f5eb"/>
+<text x="610" y="179" text-anchor="middle" font-size="18" font-weight="400" fill="#08776e">{1, 2}</text>
+<text x="610" y="249" text-anchor="middle" font-size="19" font-weight="600" fill="#08776e">2</text>
+<text x="610" y="279" text-anchor="middle" font-size="13" font-weight="400" fill="#08776e">Changed</text>
+<circle cx="732" cy="43" r="21" fill="white" stroke="#16324b" stroke-width="2.5"/>
+<text x="732" y="48" text-anchor="middle" font-size="20" font-weight="400" fill="#16324b"><tspan font-style="italic">u</tspan><tspan dy="5" font-size="13">5</tspan></text>
+<text x="732" y="116" text-anchor="middle" font-size="18" font-weight="400" fill="#16324b">1</text>
+<rect x="693" y="152" width="78" height="40" rx="10" fill="#e2eaf1"/>
+<text x="732" y="179" text-anchor="middle" font-size="18" font-weight="400" fill="#16324b">{1}</text>
+<text x="732" y="249" text-anchor="middle" font-size="19" font-weight="600" fill="#16324b">1</text>
+<text x="732" y="279" text-anchor="middle" font-size="13" font-weight="400" fill="#526e87">Fixed</text>
+</g></svg>
